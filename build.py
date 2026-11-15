@@ -960,9 +960,39 @@ T=[
  ["會議",F,P],"會議紀錄 逐字稿 本機 隱私 無機器人 Mac Markdown 聽寫 語音輸入 買斷 Ollama MCP"),
 ("limato","Limato","https://limato.app","寫作・選取文字按一鍵改成母語人士口吻的瀏覽器外掛・免費可用",
  "專為非母語寫作者設計：在 Gmail、Slack、LinkedIn、Notion 等任何網站選取文字，按一個鍵就在原地改寫成道地英文或其他 34 種語言，有道地、去 AI 味、正式、輕鬆、簡化、學術、只改文法 7 種語氣，也能邊改寫邊翻譯、查單字在這句話裡的意思；官方實測道地模式平均短 37%。免費版登入後每天 20 次改寫、免信用卡；Pro 每月 5.99 美元（年繳 47.99 美元，約每月 4 美元），不限次數，可先免費試 14 天。支援 Chrome 和 Edge，介面英文。",
- ["寫作","翻譯",F,P],"寫作 改寫 潤稿 英文 道地 非母語 文法 語氣 翻譯 Chrome 擴充 Gmail LinkedIn Slack")
+ ["寫作","翻譯",F,P],"寫作 改寫 潤稿 英文 道地 非母語 文法 語氣 翻譯 Chrome 擴充 Gmail LinkedIn Slack"),
+("exdeck","EXdeck","https://exdeck.xyz","簡報・一句話生出可編輯 PowerPoint、每月不到 2 美元的獨立開發簡報工具・免費可用",
+ "輸入一行主題，AI 寫內容並排版成完整投影片，附 3D 數據圖表、45 套主題和 20 萬個圖示，一鍵匯出可編輯的 .pptx 和 PDF，拿到 PowerPoint、Google 簡報或 Keynote 繼續改；可邀隊友一起編輯並看每個人的修改紀錄，同一帳號還能做 Word 式文件、會算公式的試算表、履歷和讀書用的閃卡。第一份簡報不用登入；免費版每月 30 點 AI 額度、可完整編輯和匯出（匯出有浮水印）；Pro 每月 1.99 美元，每天 150 點、匯出無浮水印。獨立開發者的作品，介面英文。",
+ ["簡報",F,P],"簡報 投影片 PPT PowerPoint PPTX 匯出 PDF 圖表 便宜 學生 文件 試算表 履歷 閃卡 協作"),
+("ezdoc","EZdoc","https://ezdoc.app","簡報・看著 AI 一張張做出投資簡報、可匯出 PowerPoint・免費可用",
+ "選好簡報類型（募資、業務、董事會、投資人月報、公司介紹、產品發表、專案提案、行銷計畫共 8 種），貼上你的公司資訊和數字，AI 會把版面、字型、配色、圖表和照片一張張即時畫出來，做好在瀏覽器裡點任何地方都能改，再匯出可編輯的 .pptx；同一個帳號也能做發票、履歷、傳單、網頁和表單電子簽名。免費版每月 3 次 Designs、25 份 Copies，編輯永遠免費但下載匯出要付費（官方部落格寫免費帳號是「終身 3 次」，與價格頁「每月」不一致）；不訂閱可一次付 3 美元解鎖下載，Starter 每月 19 美元（每月 8 次 Designs、可匯出 PowerPoint、無浮水印）。介面英文。",
+ ["簡報",F,P],"簡報 募資簡報 pitch deck 業務簡報 董事會 投資人報告 PPTX 匯出 PowerPoint 文件產生 履歷 傳單"),
+("paneflow","PaneFlow","https://paneflow.com","簡報・做會動的簡報，還能讓 Claude、Cursor 透過 MCP 幫你做",
+ "像設計工具一樣在格線上拖放文字、圖片、影片、3D 和圖表，每個元素都能加動畫並即時預覽；內建 AI 生圖、用一句話修圖和去背；同一份作品可輸出成影片、圖片、PDF、iFrame 嵌入，或 React、Vue、Svelte、HTML 程式碼，也能貼進 Webflow、Framer。內建 MCP 伺服器，可讓 Claude、Cursor 等 AI 代理直接幫你從頭做、改、加動畫。官網價格頁沒有免費方案（免費額度未查證）；Solo 月繳每月 8 美元（每月 100 點 AI），黑色星期五到 11/30 半價為每月 4 美元，年繳 48 美元、買斷 96 美元（同樣半價中）。介面英文。",
+ ["簡報","設計",P],"簡報 動畫簡報 pitch deck 產品發表 MCP Claude Cursor AI 代理 匯出影片 React 程式碼 Webflow Framer 生圖"),
+("saymila","Saymila","https://www.saymila.com","寫作・講話含糊重複也沒關係，直接寫成乾淨文字的語音輸入鍵盤・免費可用",
+ "在 iPhone、Android 換成 Saymila 鍵盤，或在 Mac、Windows 按住右邊 Option／Ctrl 鍵說話，它會把「嗯、那個、我是說」和講錯重說的地方拿掉，寫成可以直接送出的句子，LINE、WhatsApp、Email、Word 都能用；還能選正式商務信、條列、摘要、外交辭令，甚至海盜腔、中世紀風等 20 多種語氣，邊講邊翻成其他語言，或一鍵整理已經打好的字。語音辨識在你的裝置上做、文字整理完伺服器不保存；支援中文、英文、日文等多種語言。免費版每週 1,000 字；Plus 每月 3.99 歐元（每週 1 萬字），Pro 每月 9.99 歐元不限字數（價格以歐元標示，App 內會顯示當地幣別）。",
+ ["寫作",F,P],"寫作 語音輸入 聽寫 dictation 鍵盤 去贅字 潤稿 語氣 翻譯 iPhone Android Mac Windows 中文"),
+("cruxone","CruxOne","https://cruxone.io","寫作・寫書、做封面、排版到上架 Amazon 一站完成的作者工作台・免費可用",
+ "從一句書的描述或匯入寫到一半的稿子（Word、PDF、EPUB、TXT、Markdown，會自動切成章節）開始，在編輯器裡寫和改；付費後有寫作建議和逐章回饋的寫作教練、AI 書封、Kindle 電子書排版、扉頁和版權頁、Amazon 關鍵字與書籍介紹、翻譯成其他語言，並能直接上架 Amazon，也有市集可找編輯和設計師。免費版可寫書、匯入、匯出 PDF／EPUB／Word（書末會多一頁「Made with CruxOne」），不用信用卡；Author 每月 19 美元（每月 200 點、每月上架 3 本、無浮水印匯出），Pro 每月 39 美元才含有聲書和紙本排版。介面英文。",
+ ["寫作",F,P],"寫作 寫書 小說 自費出版 KDP Amazon 上架 書封 電子書排版 EPUB 寫作教練 翻譯 作者"),
+("vocalaba","Vocalaba","https://vocalaba.com/en","配音・專攻阿拉伯語各地方言、也會講中文的便宜 AI 配音・免費可用",
+ "以阿拉伯語為主的文字轉語音：埃及、海灣、馬格里布等 20 多種阿拉伯方言，另有英、法、西、日、中、韓等共 26 種語言／地區選項、30 個 HD 聲音、12 種語氣風格，可下載無損 WAV，也能用同一份額度做 30 秒歌曲片段或整首歌。免費版每月 1,000 字元（每次最多 600 字元）、4 個聲音、不用信用卡；Starter 每月 4.99 美元（每月 5 萬字元、全部 30 個聲音），Pro 每月 9.99 美元 10 萬字元。介面英文和阿拉伯文。",
+ ["配音",F,P],"文字轉語音 TTS 配音 阿拉伯語 方言 多語 中文 YouTube 旁白 有聲書 AI 歌曲 便宜"),
+("damruvani","DamruVani","https://damruvani.trinetraailabs.in","配音・印度 38 種語言、可用情緒標籤指揮語氣的 AI 配音・免費可用",
+ "印度新創 Trinetra AI Labs 做的文字轉語音，可寫印地語、英語（印度）、孟加拉語、泰米爾語等 38 種印度語言（其中 16 種有母語聲音），在台詞裡加 [happy]、[whisper]、[storytelling] 等標籤就能指揮情緒、插入停頓或笑聲，有新聞主播、老師、說書人等 12 種角色和公開 API；付費方案可多人對話、用自己的錄音做專屬聲音（需本人朗讀同意句並經人工審核）。免費版每月 1 萬點（1 字元 1 點，約 26 分鐘、每天上限 2,000 點），僅限個人非商用、檔尾有一聲鼓聲提示；Starter 每月 299 印度盧比（含稅，約 3.4 美元，依匯率換算）5 萬點並可商用。不支援中文。",
+ ["配音",F,P],"文字轉語音 TTS 配音 印度語 印地語 多語 情緒標籤 角色聲音 多人對話 聲音複製 API 便宜"),
+("qorqbot","qorqbot","https://www.qorqbot.com","自動化・用你已付費的 Claude Code、Codex 在背景主動處理業務的 AI 代理・免費可用",
+ "裝在自己電腦上的「主動型」AI 代理，借用你本來就訂閱的 Claude Code、Codex 等（也可改用託管模型）來跑長時間、多步驟的業務工作，例如對外聯絡、同步 CRM、排會議、處理信件；會學你的偏好和流程，可同時開多個 Bot 分工，碰到敏感動作會先問你。原始碼公開在 GitHub（PolyForm 非商用授權），支援 Apple 晶片 Mac、Windows（透過 WSL2）和 Ubuntu 24.04。個人非商用永久免費、功能完整；工作／接案用的商業授權每月 10 美元（年繳 120 美元），2027 年 1 月 1 日前商業使用也免費。需要自己有 AI 訂閱或模型，介面英文，偏進階使用者。",
+ ["自動化",F,P],"自動化 AI 代理 Agent 主動 背景執行 Claude Code Codex CRM 排程 email 本機 隱私 開源"),
+("replay","Replay","https://tryreplay.online","會議・不派機器人進會、一次 10 美元買斷的 Mac 會議錄影",
+ "直接從 Mac 錄下 Google Meet（瀏覽器）、Zoom 和 Teams 的影音，不會有記錄機器人出現在與會名單裡；你和對方的聲音分在兩條音軌，逐字稿每句標好「我／對方」，逐字稿、摘要、決議和待辦都在 Mac 本機產生，錄音存成一般檔案，可搜尋所有舊會議，也有唯讀的本機 MCP 讓 Claude 等助理讀你的會議。一次買斷 10 美元（美國未稅價，各國以結帳顯示為準），可啟用 2 台 Mac、啟用後可離線用，沒有訂閱；沒有免費版。需 Apple 晶片和 macOS 26 以上，摘要要用 Apple Intelligence。獨立開發者作品，介面英文。",
+ ["會議",P],"會議錄影 會議紀錄 逐字稿 無機器人 Mac 本機 隱私 一次買斷 Zoom Google Meet Teams 分軌 MCP"),
+("tacie","Tacie","https://tacie.app/en/","會議・開會時有人問「當初為什麼這樣決定」就即時找出答案的 Mac 會議助理・免費可用",
+ "在 Mac 上直接聽 Zoom、Google Meet 或會議室麥克風，不派機器人進會；會中有人提問時，它會翻找你過去的會議和已連接的 Notion、Jira、Confluence、Linear、GitHub、Google Drive，幾秒內把答案和出處顯示在畫面上，會後寫好決議、待辦（含負責人和期限）與待釐清問題，分享螢幕時它不會入鏡。逐字稿和筆記存在你的 Mac，音訊只在雲端轉錄和寫筆記時處理。目前是免費 Beta、每月有使用上限（上限多少官網沒寫），之後會改訂閱制，付費價格未查證。需 Apple 晶片、macOS 14 以上，iPhone 版即將推出；韓國團隊開發，介面有英文和韓文。",
+ ["會議",F],"會議紀錄 會議助理 即時查答案 無機器人 Mac Notion Jira Linear GitHub 決議 待辦 韓文")
 ]
-assert len(T)==320
+assert len(T)==330
 def img(k):
     return "data:image/jpeg;base64,"+base64.b64encode(open(f"/workspace/ai-tools/img/{k}.jpg","rb").read()).decode()
 e=html.escape
@@ -999,9 +1029,9 @@ btn.addEventListener('click',function(){var d=new Date(Date.now()+8*36e5).toISOS
  window.open(window.__niURL,'_blank');
  if(confirm('送出後要清除這些勾選嗎？（已列入的才會清除）')){for(var j=0;j<lines.length;j++)delete st[ks[j]];document.querySelectorAll('.c').forEach(function(c){if(!st[c.getAttribute('href')]){c.classList.remove('ni-on');c.querySelector('.nic').checked=false}});save();}});
 save();})();'''
-H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-14</title><style>
+H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-15</title><style>
 {CSS}</style></head>
-<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-14 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
+<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-15 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
 {JS}
 </script></body></html>'''
 open("/workspace/ai-tools/index.html","w",encoding="utf-8").write(H)
