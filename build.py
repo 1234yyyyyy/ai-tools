@@ -990,9 +990,39 @@ T=[
  ["會議",P],"會議錄影 會議紀錄 逐字稿 無機器人 Mac 本機 隱私 一次買斷 Zoom Google Meet Teams 分軌 MCP"),
 ("tacie","Tacie","https://tacie.app/en/","會議・開會時有人問「當初為什麼這樣決定」就即時找出答案的 Mac 會議助理・免費可用",
  "在 Mac 上直接聽 Zoom、Google Meet 或會議室麥克風，不派機器人進會；會中有人提問時，它會翻找你過去的會議和已連接的 Notion、Jira、Confluence、Linear、GitHub、Google Drive，幾秒內把答案和出處顯示在畫面上，會後寫好決議、待辦（含負責人和期限）與待釐清問題，分享螢幕時它不會入鏡。逐字稿和筆記存在你的 Mac，音訊只在雲端轉錄和寫筆記時處理。目前是免費 Beta、每月有使用上限（上限多少官網沒寫），之後會改訂閱制，付費價格未查證。需 Apple 晶片、macOS 14 以上，iPhone 版即將推出；韓國團隊開發，介面有英文和韓文。",
- ["會議",F],"會議紀錄 會議助理 即時查答案 無機器人 Mac Notion Jira Linear GitHub 決議 待辦 韓文")
+ ["會議",F],"會議紀錄 會議助理 即時查答案 無機器人 Mac Notion Jira Linear GitHub 決議 待辦 韓文"),
+("newgenslides","NewGen Slides","https://newgenslides.com","簡報・讓觀眾能點、能拉滑桿的互動式網頁簡報，用密碼連結分享・免費可用",
+ "用一句話描述或口述想法、丟進檔案，AI 會把簡報做成網頁，裡面可以放即時互動圖表、可點的地圖、投資報酬率試算器、測驗和投票、模擬器、產品配置器和團隊小遊戲，觀眾能自己拖滑桿、改數字看結果；做好用一條加密碼的私人連結分享，手機、筆電都能打開，也能看每份簡報每天的瀏覽數。免費帳號可做第一份簡報：一次性 60 點 AI 額度、3 個專案、1 份上線簡報，會有小「Made with」標記、不用信用卡；Personal 每月 20 美元（每月 300 點、約可做 5 份新簡報加 100 次小修改，3 份上線簡報），點數不夠可加購 300 點 5 美元。匯出 PowerPoint 標示即將推出。介面英文。",
+ ["簡報",F,P],"簡報 互動簡報 網頁簡報 圖表 地圖 試算器 測驗 投票 密碼分享 業務提案 培訓 手機"),
+("editableppt","EditablePPT","https://editableppt.com","簡報・把 AI 生成的投影片圖片、截圖或 PDF 拆層，變回可編輯的 PowerPoint・免費可用",
+ "很多 AI 做出來的投影片只是一張圖，改不了字；把 PNG、JPG 或 PDF 丟進去，它會把文字、文字底塊、照片、圖示、卡片和背景拆成 6 個圖層，文字變回 PowerPoint 原生文字框可以直接改，再下載成 .pptx；也能把 PPTX 或貼上的筆記重新排版，或把簡報整理成讀書筆記（Word／PDF）。一次可上傳 20 張，PDF 最多 20 頁。圖表和表格可能只變回圖片、不是可改數字的原生圖表，有外框或貼紙效果的花字也通常改不了。註冊送 100 點（標準模式每頁 40 點，約 2 頁），圖片投影片和筆記轉 PPTX 免費；不想訂閱可一次買 20 頁 1.99 美元、點數永不過期；Starter 每月 9 美元（約 150 頁）。",
+ ["簡報",F,P],"簡報 圖片轉 PPT PDF 轉 PPTX 可編輯 拆圖層 截圖 AI 投影片 PowerPoint 文字辨識 讀書筆記"),
+("openatelier","Open Atelier","https://openatelier.co","寫作・像寫作老師一樣讀你的小說章節，指出毛病、教你改，再檢查改得對不對・免費可用",
+ "寫小說用：把章節貼進來，它會標出對白標籤和節奏、視角跑掉、贅字、重複用詞和陳腔濫調、背景交代太多、場景沒有張力、角色名字前後不一等問題，說明為什麼是問題，並附 14 堂免費寫作課和練習，讓你用自己的稿子練、再檢查你改好了沒；這套檢查用規則跑、不呼叫 AI，針對已出版小說調校過。每份稿子可選「純人寫」（伺服器端保證完全不碰 AI）、「教練」（AI 只在旁邊留評語）或「共寫」（AI 建議段落，採用的部分會標示為 AI 產生），並留下作者身分紀錄。可從 Word、Scrivener 匯入，匯出 Word、EPUB、PDF。免費版編輯器、章節檢查、所有課程不限次數，另每月 3 次教練閱讀、20 次共寫、10 次對書提問；Atelier 方案每月 21 美元（年繳 189 美元），新帳號可免信用卡試用 7 天。目前 Beta，介面英文、以英文小說為主。",
+ ["寫作",F],"寫作 小說 寫作教練 改稿 回饋 寫作課 對白 視角 贅字 純人寫 共寫 Scrivener EPUB"),
+("talkativ","Talkativ","https://talkativ.app","寫作・Mac、Windows 按一個快捷鍵說話，字就打進游標所在處的語音輸入・免費可用",
+ "在任何 App 裡按 Windows 的 Ctrl + 空白鍵或 Mac 的 Option + 空白鍵，照平常講話，它會把話轉成加好標點、可以直接送出的文字，打在游標所在的地方：Gmail、Outlook、Slack、Teams、WhatsApp、Telegram、Word、Google 文件、Notion、Excel、程式編輯器、AI 助理都能用，支援 100 種語言，可加自訂詞彙，也能開進階排版（條列、段落）。免費版每週 2,200 字、每 7 天重置、沒有期限也不用信用卡；Pro 每月 7 美元（年繳 56 美元）不限字數；Max 每月 11 美元再加「Genius Mode」（選取文字後用講的叫它改寫）和 31 種寫作風格的改寫畫面。只有 Mac 和 Windows 版，介面英文。",
+ ["寫作",F,P],"寫作 語音輸入 聽寫 dictation 語音轉文字 打字 快捷鍵 Mac Windows 100 種語言 改寫 便宜"),
+("ttslark","TTSLark","https://ttslark.com","配音・一次最長 10 分鐘、附對好時間字幕的 AI 配音，免費版就能商用・免費可用",
+ "貼上腳本、選一個聲音（或把兩個聲音混成你自己的），就產生 MP3 和同步對好時間的 SRT／VTT 字幕，一整支 YouTube 影片、一章故事或一堂課可以一次做完、聲音語速前後一致；腳本裡可插入停頓、放慢、指定唸法的標記，有 TikTok 配音、旁白、日文、中文、阿拉伯文等專區，付費版可用 40 種語言、1,600 多個聲音並用 AI 整理腳本。每個方案都能商用、沒有浮水印。免費版送 5 點、永不過期（每點最多 10 分鐘，共約 50 分鐘，免費聲音 50 多個、9 種語言）；Starter 每月 6.99 美元（每月 100 點、可輸出 WAV、優先算圖），另可買 100 點 5 美元的永久點數包。介面英文。",
+ ["配音",F,P],"文字轉語音 TTS 配音 旁白 字幕 SRT VTT 商用 無浮水印 YouTube TikTok 中文 混合聲音 長篇"),
+("toolscase","Toolscase Voice Studio","https://voice.toolscase.com","配音・文字轉語音、影片配音剪輯、語音轉文字三合一的瀏覽器工作室・免費可用",
+ "同一個帳號有三個工具：文字轉語音（22 個聲音、9 種語言，可多人對話腳本、發音字典，或把 PDF、Word、EPUB、網址整份轉成有章節的有聲書 MP3）；時間軸式影片配音編輯器，可在影片上加旁白和背景音樂；以及用 Whisper 做的語音轉文字，可標出不同講者、匯出 TXT／SRT。另有 AI 會議紀錄、摘要、翻譯、Podcast 腳本，和音檔轉檔、剪輯、合併等小工具。網頁版可在電腦和手機用，也能安裝成 App。免費版每月 500 字元（約 30 秒語音）、10 分鐘轉錄、5 次 AI 動作，只能下載 128 kbps MP3，影片最長匯出 3 分鐘；Starter 每月 9 美元（每月 20 萬字元約 222 分鐘、300 分鐘轉錄、WAV 輸出、全部聲音）。聲音複製標示即將推出。獨立開發者作品，介面英文。",
+ ["配音","字幕",F,P],"文字轉語音 TTS 配音 影片旁白 有聲書 語音轉文字 Whisper 字幕 SRT 會議紀錄 Podcast 瀏覽器"),
+("tontaube","Tontaube","https://tontaube.ai/product/","配音・德國小團隊自訓模型，把 PDF 做成有聲書、免費複製聲音，用多少付多少",
+ "德國公司自己訓練的語音模型，主打長篇朗讀也自然：在 App（iPhone、Android、網頁）上傳 PDF、文字檔或文件，用 AI 整理文字後選一個 AI 講者或用一段錄音複製自己的聲音（複製聲音免費），做成有聲書或 Podcast，可下載、自行出版到它的串流社群，版權和商用權歸你；開發者也有低延遲 API，模型權重已公開在 Hugging Face。目前只支援英文和德文，其他語言標示即將推出。沒有月費：註冊送 20 萬字元，之後每 100 萬字元 5 美元（約每分鐘 0.0042 美元），儲值不會過期。不支援中文。",
+ ["配音",F,P],"文字轉語音 TTS 有聲書 audiobook 聲音複製 PDF 轉語音 Podcast 英文 德文 API 開放權重 按量計費 便宜"),
+("forgenotes","ForgeNotes","https://notes.thecontentforge.io","會議・不派機器人、開錄時會大聲宣告「本會議正在錄音」的會議紀錄・免費可用",
+ "在 Windows、Mac、iPhone、Apple Watch 或瀏覽器按下錄音，它會先用喇叭說出「本會議正在錄音」讓大家知道，之後產生分講者的逐字稿、摘要、決議和每個待辦（誰負責、何時到期），每一條都連回當時那句話可以重播；可跨所有會議提問「誰答應了什麼」，把摘要寄給與會者（不寄逐字稿和錄音），付費版能貼到 Slack 或轉成 HubSpot、Asana、Linear、Jira 任務。Windows 版可同時錄你的麥克風和電腦播出的聲音，Zoom、Teams、Google Meet 都行；Mac 版要另外裝免費的 BlackHole 才錄得到對方。錄音和轉錄任何方案都不限時數、41 種語言，資料不拿去訓練 AI。免費版每月 10 場或 4 小時會議有 AI 筆記（先到為準）、可問最近 30 天的會議；Pro 每月 6.99 美元（年繳 69.90 美元），目前付費要在 iPhone App 內購買。介面英文。",
+ ["會議",F,P],"會議紀錄 逐字稿 無機器人 錄音告知 決議 待辦 Windows Mac iPhone Apple Watch Zoom Teams Google Meet Slack"),
+("klang","Klang","https://klang.ai","會議・瑞典語音實驗室做的團隊會議記憶庫，資料放歐洲、可接 AI 代理・免費可用",
+ "把會議室裡的面對面討論、電話和線上會議（用 iPhone、Android App、Mac／Windows 桌面版（Beta）或網頁錄）全部轉成逐字稿和摘要，串成整個團隊共用、可搜尋、可提問、可分析的對話記憶庫，例如追蹤某位客戶的需求從第一次訪談一路到上線決策；可透過 MCP 讓 AI 代理讀取，也有 API。瑞典團隊自己訓練語音模型（例如開放的瑞典語、丹麥語模型 Pianissimo），資料存放在歐洲、通過 ISO 27001。免費版有會議轉錄、會議助理、手機與桌面 App、摘要和對話，但只保留最近 30 天紀錄、MCP 每天 30 次（每月轉錄上限官網沒寫）；Pro 每人每月 16 歐元（未稅），保存全部歷史、整份講者辨識、匯出 Word／Excel／SRT、翻譯和自動化，可先試用 7 天。中文辨識品質未查證。",
+ ["會議",F,P],"會議紀錄 逐字稿 團隊記憶 面對面會議 電話錄音 搜尋 MCP AI 代理 歐洲 隱私 ISO 27001 瑞典"),
+("rakazo","Rakazo","https://rakazo.com","自動化・開源、可自架的 AI 機器人團隊，幫你清信箱、做業務研究、跑排程工作・免費可用",
+ "替不同工作各開一個 AI 機器人，例如收件匣管理員、業務開發、帳務管理、Bug 分類、人才招募，它們有自己的電腦（沙盒）可以跑程式、改檔案、上網操作 Gmail 等網站，能按排程、Webhook 或連接的事件自動觸發，彼此共享記憶、互相分工；寄信、付款等敏感動作可設成要你核准，草稿會先擱著等你看。可接 Claude、ChatGPT 或任何 API 金鑰，也能用本機模型，用網頁、桌面版或手機 App 跟它們對話，透過 MCP 串接其他工具。採 Apache 2.0 開源、GitHub 約 8,600 顆星，自己架在伺服器或電腦上（Docker 或沙盒）完全免費；不想自架，託管的 Standard 方案每月 15 美元（年繳每月 12 美元，模型自備，含每月 25 小時機器人電腦），可試用 7 天。由 Inbox Zero 團隊開發，介面英文，自架偏進階使用者。",
+ ["自動化",F,P],"自動化 AI 代理 Agent 機器人團隊 開源 自架 收件匣 email 業務開發 排程 Webhook MCP 核准 Claude")
 ]
-assert len(T)==330
+assert len(T)==340
 def img(k):
     return "data:image/jpeg;base64,"+base64.b64encode(open(f"/workspace/ai-tools/img/{k}.jpg","rb").read()).decode()
 e=html.escape
@@ -1029,9 +1059,9 @@ btn.addEventListener('click',function(){var d=new Date(Date.now()+8*36e5).toISOS
  window.open(window.__niURL,'_blank');
  if(confirm('送出後要清除這些勾選嗎？（已列入的才會清除）')){for(var j=0;j<lines.length;j++)delete st[ks[j]];document.querySelectorAll('.c').forEach(function(c){if(!st[c.getAttribute('href')]){c.classList.remove('ni-on');c.querySelector('.nic').checked=false}});save();}});
 save();})();'''
-H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-15</title><style>
+H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-16</title><style>
 {CSS}</style></head>
-<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-15 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
+<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-16 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
 {JS}
 </script></body></html>'''
 open("/workspace/ai-tools/index.html","w",encoding="utf-8").write(H)
