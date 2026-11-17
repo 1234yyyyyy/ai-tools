@@ -1020,9 +1020,39 @@ T=[
  ["會議",F,P],"會議紀錄 逐字稿 團隊記憶 面對面會議 電話錄音 搜尋 MCP AI 代理 歐洲 隱私 ISO 27001 瑞典"),
 ("rakazo","Rakazo","https://rakazo.com","自動化・開源、可自架的 AI 機器人團隊，幫你清信箱、做業務研究、跑排程工作・免費可用",
  "替不同工作各開一個 AI 機器人，例如收件匣管理員、業務開發、帳務管理、Bug 分類、人才招募，它們有自己的電腦（沙盒）可以跑程式、改檔案、上網操作 Gmail 等網站，能按排程、Webhook 或連接的事件自動觸發，彼此共享記憶、互相分工；寄信、付款等敏感動作可設成要你核准，草稿會先擱著等你看。可接 Claude、ChatGPT 或任何 API 金鑰，也能用本機模型，用網頁、桌面版或手機 App 跟它們對話，透過 MCP 串接其他工具。採 Apache 2.0 開源、GitHub 約 8,600 顆星，自己架在伺服器或電腦上（Docker 或沙盒）完全免費；不想自架，託管的 Standard 方案每月 15 美元（年繳每月 12 美元，模型自備，含每月 25 小時機器人電腦），可試用 7 天。由 Inbox Zero 團隊開發，介面英文，自架偏進階使用者。",
- ["自動化",F,P],"自動化 AI 代理 Agent 機器人團隊 開源 自架 收件匣 email 業務開發 排程 Webhook MCP 核准 Claude")
+ ["自動化",F,P],"自動化 AI 代理 Agent 機器人團隊 開源 自架 收件匣 email 業務開發 排程 Webhook MCP 核准 Claude"),
+("slicess","Slicess","https://slicess.com","簡報・一句話加上 PDF 或文件，一分鐘生出每個字都能改的設計感簡報・免費可用",
+ "描述你要的簡報、附上 PDF、文件或圖片，它會先讀檔、挑一套合主題的專業版型，把內容寫進版型自己的文字框、在相框裡畫新圖，大約一分鐘做好；做出來是真正的投影片而不是一張圖，在畫布編輯器裡可以移動、縮放、群組、圖層、漸層、60 種字體、圖表、圖示和講者備註，也能用對話叫 AI 重寫、換風格或重做某一頁（例如「把每週數字改成圖表」會放上可編輯的真圖表），新增的頁面會照整份簡報的風格寫。可在瀏覽器直接簡報、分享連結或匯出 PDF。免費版每月 150 點（建一份簡報 15 點、每張 AI 投影片 3 點、AI 圖片 30 點），簡報最多 8 頁、會有 Slicess 標記；Pro 每月 19 美元（1,000 點、最多 15 頁、去標記、品牌色與字體）；匯出 PowerPoint 要 Plus 每月 39 美元。手動編輯、簡報、分享和匯出不扣點。2026 年 11 月剛上線，介面英文。",
+ ["簡報",F,P],"簡報 AI 簡報 投影片 設計 版型 PDF 轉簡報 可編輯 圖表 畫布 品牌 MCP 新創"),
+("glowdeck","GlowDeck","https://glowdeck.ai","簡報・把會議錄音直接變成有圖表、時間軸的 PowerPoint／Keynote 簡報・免費可用",
+ "開完會不想再花一下午整理成簡報：把錄音檔丟進去，或連接 Zoom、Teams、Webex，它會讀逐字稿，把會中講到的數字做成真的長條圖、折線圖，把「某某時候前上線」整理成路線圖和時間軸，再把決議、負責人和待辦排成有故事線的簡報，匯出 PowerPoint、Keynote 或 PDF 後可以自己改。官方說錄音處理完 30 天內自動刪除、不拿來訓練模型。前 25 次轉換免費（不用信用卡），之後 Pro 每月 12.99 美元不限次數、無浮水印。以 Mac 版為主（macOS 13 以上，另有 iOS App），中文會議的辨識品質未查證，介面英文。",
+ ["簡報",F,P],"簡報 會議轉簡報 錄音轉投影片 PowerPoint Keynote 圖表 時間軸 路線圖 決議 待辦 Zoom Teams Mac"),
+("murmur","Murmur","https://saymurmur.app","寫作・Mac 上按住右 ⌘ 說話就打字，AI 在本機潤稿，還會順手記會議・一次買斷",
+ "在 Mac 任何能打字的地方按住右邊 ⌘ 講話，它會把口語（含「嗯、那個」）整理成通順的文字打進去，還會依 App 調整語氣，例如在 Mail 裡自動變正式；按另一個鍵可以用講的修改選取的文字。語音辨識在 Mac 的神經引擎上跑、下載一次就能離線用，最多 99 種語言、會自動判斷你講哪一種（列出支援中文），潤稿用 Apple Intelligence。1.1 版加入會議筆記：Zoom、Meet、Teams、FaceTime 開始時會問要不要記，不會有機器人進會議，掛斷後摘要、決議和分工就寫好（摘要需 macOS 26 加 Apple Intelligence），錄音 7 天後自動刪。不用帳號，可先免費試 2,000 字；買斷 19 美元（上市優惠價，原價 29 美元），可裝 3 台 Mac，第 1 版更新免費、之後大改版可能另收費。只有 Mac 版（macOS 14 以上）。",
+ ["寫作",P],"寫作 語音輸入 聽寫 dictation 本機 離線 隱私 Mac 潤稿 買斷 會議筆記 無機器人 Apple Intelligence 99 種語言"),
+("saylark","Saylark","https://www.saylark.com","寫作・Mac 語音輸入，基本聽寫永久免費，還能用講的叫它改短、翻譯、變條列・免費可用",
+ "在 Mac 上任何 App 裡用講的打字：Slack、Gmail、Notion、程式編輯器都能用，支援 100 多種語言，可加自訂字典和常用片語、有草稿區和轉錄紀錄。Pro 的 Agent 模式可以對剛寫好的文字下口令，例如「講得更有合作感」、「精簡一點」、「翻成英文」、「變成條列」，不用動手；Pro 另有會議錄音與 AI 摘要、講者辨識、待辦追蹤和團隊協作。免費 Basic 永久免費、基本聽寫不限次數、不用信用卡；Pro 每月 15 美元，每次下載都附 14 天 Pro 免費試用。只有 Mac 版（macOS 14 以上，Apple Silicon 與 Intel 都可），介面英文，中文辨識品質未查證。",
+ ["寫作",F,P],"寫作 語音輸入 聽寫 dictation 語音轉文字 Mac 改寫 翻譯 條列 Agent 會議摘要 Wispr Flow 替代"),
+("simstim","Simstim","https://simstim.tech","會議・免費開源的 Mac 通話錄音轉文字，每通電話存成一個 Markdown 檔・免費可用",
+ "Zoom、Teams、FaceTime、Slack 或瀏覽器通話開始時，按一下就同時錄你的麥克風和對方聲音（不會自己偷錄、也沒有機器人進會議），在你的 Mac 上即時轉文字、掛斷後再精修一次，音檔不離開電腦。每通通話存成一個 Markdown 檔（可附音檔）放在你選的資料夾，Obsidian、git、任何編輯器都能開，點時間戳就能聽那一段，還會把「你答應別人的、別人答應你的、還沒解決的問題」彙整到一份清單。要摘要的話接你已經在用的 Claude 或 ChatGPT，或填自己的 API 金鑰，只送文字不送音檔、不收點數。採 MIT 授權完全免費、不用帳號、不蒐集使用資料。限制：目前只支援 Apple Silicon Mac（macOS 14.2 以上），Windows 與 Linux 尚在開發；只分得出「我」和「對方」，分不出多位講者；第一次啟動要下載約 1.55 GB 語音模型。介面英文，中文辨識品質未查證。",
+ ["會議",F,P],"會議紀錄 通話錄音 逐字稿 本機 離線 隱私 開源 Markdown Obsidian 待辦 承諾清單 Mac Whisper Parakeet"),
+("reline","Reline","https://www.reline.so","會議・不用機器人的會議筆記，還能把會議直接做成簡報和圖解・免費可用",
+ "不派機器人進會議，直接錄下 Zoom、Meet、Teams 或面對面會議，即時分講者轉文字（60 多種語言），會後給 AI 摘要和各種角度的「Lenses」整理，抓出有負責人和期限的待辦、會前給你這位客戶過去談過什麼的簡報（Briefing），也能跨所有筆記提問並附會議原話。Reline Studio 可以把會議內容做成投影片和 AI 圖解，匯出 PDF、PowerPoint、PNG、SVG；還有看板、時間軸的規劃工具和衝刺燃盡圖，會議裡的下一步會自動放進去。可串 Google 行事曆、Slack、Notion、Linear、Zapier 和 MCP（Claude、ChatGPT）。免費版每月 10 小時轉錄、每份筆記最長 1 小時、每天 1 份簡報和 1 張圖解（每月各 10 份）；Professional 每人每月 15 美元（年繳 12 美元）不限轉錄與簡報。有桌面版也有網頁版，介面英文。",
+ ["會議",F,P],"會議紀錄 逐字稿 無機器人 摘要 待辦 會議轉簡報 圖解 PowerPoint 規劃 衝刺 Slack Notion Linear MCP"),
+("vox9","Vox9","https://vox9.io/for-authors.html","配音・獨立作者每月 10 萬字元免費 AI 旁白，把小說變有聲書並直接上架收打賞・免費可用",
+ "給寫小說、連載的獨立作者：把文字貼上，用 100 多種 AI 聲音（背後是 ElevenLabs）唸成有聲書，每月免費 10 萬字元（約 1.5 小時音訊），每月重置、不用信用卡也沒有試用期，改稿可以免費重新產生；不夠可以加購點數包（3、12、22 美元，買了不會過期）。做好直接發布在 Vox9 的科幻、奇幻有聲故事平台，聽眾可免費收聽、追蹤、留言，也可以打賞（作者拿 80%）或設每月訂閱（作者拿 50%），滿 9 美元就能提領到 PayPal。主要缺點：用它的 AI 旁白做出來的音檔只授權在 Vox9 上發布，不能拿去別的平台賣；以英文內容和科幻奇幻聽眾為主，中文聲音品質未查證。",
+ ["配音",F,P],"配音 有聲書 audiobook AI 旁白 小說 獨立作者 連載 ElevenLabs 免費額度 打賞 訂閱 科幻 奇幻"),
+("localtext2voice","LocalText2Voice","https://github.com/estebanstifli/LocalText2Voice","配音・免費開源的 Windows 長篇配音工作室，本機顯卡跑多種 TTS 模型做有聲書和影片・免費可用",
+ "把書、課程、文章或腳本變成有聲書、Podcast、紀錄片或動畫影片的桌面軟體：可以完全離線在自己電腦上跑 Piper、Kokoro、Chatterbox、Qwen3 TTS、IndexTTS-2.5 等語音引擎，3.0 版（2026 年 11 月）再加上 Higgs Audio v3、Fish Audio S2 Pro、聯發科的 Breeze TTS 2 和 VoxCPM 2（支援 CPU、CUDA、Vulkan，模型按需下載）；也可以選擇接 OpenAI、ElevenLabs、Gemini、Azure 等雲端語音。流程為長篇設計：匯入或撰寫腳本、產生旁白、逐段審聽修改（每段可單獨換文字、參考聲音和參數再重產）、混音，再用影片分鏡規劃場景、產生畫面、輸出長片 MP4；可用文字描述設計聲音、用自己的錄音當參考聲音，也有 MCP 讓 AI 代理操作。MIT 授權完全免費，提供已簽章的 Windows 10／11 安裝檔，Linux 要從原始碼裝；本機大模型需要不錯的顯卡（RTX 5060 Ti 16GB 這類可跑），設定偏進階，介面英文。",
+ ["配音",F,P],"配音 文字轉語音 TTS 本機 離線 開源 Windows 有聲書 Podcast 旁白 Kokoro Breeze TTS 聲音複製 CUDA 影片分鏡"),
+("hark","Hark","https://harkaiagent.com","自動化・Chrome 側邊欄的 AI 代理，幫你回信、在網站上點選訂位，最後一步會先問你・免費可用",
+ "裝成 Chrome 擴充功能，在側邊欄用打字或語音叫它做事：讀目前網頁或信件摘要並擬回覆，在 Gmail、Outlook 裡直接處理信件，或在網站上替你點選、填表、訂位（例如「幫我訂明晚 8 點兩位」），送出、付款這類最後一步會先停下來等你按核准；另有 Tracker 幫你追蹤待辦和網頁變化，也能拿圖片問問題。用的是你自己已登入的瀏覽器，不用另外交帳密。免費版所有模式都能用，但每天只有 1 次 AI 請求、不用帳號；Pro 每月 14.99 美元（年繳 39.99 美元，約每週 0.77 美元，或每週 5.99 美元附 2 天試用）不限次數、多一個處理難題的強模型、可裝 3 個瀏覽器。介面英文。",
+ ["自動化",F,P],"自動化 瀏覽器代理 AI agent Chrome 擴充 側邊欄 Gmail Outlook 回信 填表 訂位 核准 待辦追蹤"),
+("pally","Pally","https://pally.com","自動化・用 iMessage、WhatsApp、Telegram 傳訊息就能使喚的 AI 私人助理，自動化全免費・免費可用",
+ "不用裝 App，像跟朋友傳訊息一樣叫它做事：接上 Gmail、Outlook、Google 行事曆、Slack、Notion、Linear、Drive、Granola、WhatsApp 等，每天早上給你重點簡報、重要訊息提醒；可以設不限數量的自訂自動化，例如「房東寄信來就傳訊息給我」，收件匣整理會把不需要你的信歸檔、替你在 Gmail／Outlook 擬好回覆草稿；還會上網查資料、追航班降價退款和帳單續約提醒、代你訂位購物和打電話問報價，沒交代過的事會先問你。Pally 會有自己的電話號碼和 email，還會記住你生活裡的人和細節。官方定價頁寫明完全免費、用量「幾乎不限」（每週回補）、不用信用卡；付費只有每月 95 美元的 Cloud Mac 加購（讓它 24 小時用你的 iMessage）和邀請制 VIP。缺點：隱私政策預設會用資料訓練模型（可關閉），官網目前也提示流量大可能變慢；以美國用戶和英文為主。",
+ ["自動化",F,P],"自動化 AI 私人助理 傳訊息 iMessage WhatsApp Telegram 收件匣整理 email 自動化 行事曆 提醒 訂位 打電話 免費")
 ]
-assert len(T)==340
+assert len(T)==350
 def img(k):
     return "data:image/jpeg;base64,"+base64.b64encode(open(f"/workspace/ai-tools/img/{k}.jpg","rb").read()).decode()
 e=html.escape
@@ -1059,9 +1089,9 @@ btn.addEventListener('click',function(){var d=new Date(Date.now()+8*36e5).toISOS
  window.open(window.__niURL,'_blank');
  if(confirm('送出後要清除這些勾選嗎？（已列入的才會清除）')){for(var j=0;j<lines.length;j++)delete st[ks[j]];document.querySelectorAll('.c').forEach(function(c){if(!st[c.getAttribute('href')]){c.classList.remove('ni-on');c.querySelector('.nic').checked=false}});save();}});
 save();})();'''
-H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-16</title><style>
+H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-17</title><style>
 {CSS}</style></head>
-<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-16 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
+<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-17 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
 {JS}
 </script></body></html>'''
 open("/workspace/ai-tools/index.html","w",encoding="utf-8").write(H)
