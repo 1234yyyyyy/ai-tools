@@ -1050,9 +1050,39 @@ T=[
  ["自動化",F,P],"自動化 瀏覽器代理 AI agent Chrome 擴充 側邊欄 Gmail Outlook 回信 填表 訂位 核准 待辦追蹤"),
 ("pally","Pally","https://pally.com","自動化・用 iMessage、WhatsApp、Telegram 傳訊息就能使喚的 AI 私人助理，自動化全免費・免費可用",
  "不用裝 App，像跟朋友傳訊息一樣叫它做事：接上 Gmail、Outlook、Google 行事曆、Slack、Notion、Linear、Drive、Granola、WhatsApp 等，每天早上給你重點簡報、重要訊息提醒；可以設不限數量的自訂自動化，例如「房東寄信來就傳訊息給我」，收件匣整理會把不需要你的信歸檔、替你在 Gmail／Outlook 擬好回覆草稿；還會上網查資料、追航班降價退款和帳單續約提醒、代你訂位購物和打電話問報價，沒交代過的事會先問你。Pally 會有自己的電話號碼和 email，還會記住你生活裡的人和細節。官方定價頁寫明完全免費、用量「幾乎不限」（每週回補）、不用信用卡；付費只有每月 95 美元的 Cloud Mac 加購（讓它 24 小時用你的 iMessage）和邀請制 VIP。缺點：隱私政策預設會用資料訓練模型（可關閉），官網目前也提示流量大可能變慢；以美國用戶和英文為主。",
- ["自動化",F,P],"自動化 AI 私人助理 傳訊息 iMessage WhatsApp Telegram 收件匣整理 email 自動化 行事曆 提醒 訂位 打電話 免費")
+ ["自動化",F,P],"自動化 AI 私人助理 傳訊息 iMessage WhatsApp Telegram 收件匣整理 email 自動化 行事曆 提醒 訂位 打電話 免費"),
+("flamigo","Flamigo","https://flamigo.ai","簡報・把筆記或文件做成可改的精美投影片，沒有月費、用多少買多少點數・免費可用",
+ "貼上筆記、上傳文件或說一個想法，Flamigo 會先讓你看大綱、選風格再做成投影片，也可以透過 MCP 讓其他 AI 助理直接幫你做片。免費帳號送 200 萬點（約 20 張），可編輯並下載 HTML，不必綁卡；付費是一次買斷點數，2 美元 200 萬點、5 美元 800 萬點、10 美元 2,000 萬點，點數不會過期，買了才能下載可編輯的 PowerPoint。沒有月費。",
+ ["簡報",F,P],"簡報 投影片 筆記 文件 MCP PowerPoint 點數 一次買斷 免費"),
+("mintslide","MintSlide","https://mintslide.com","簡報・用一句話做成有論點、有圖表的投影片，還能匯出可編輯的 PowerPoint・免費可用",
+ "描述題目或貼上內容，MintSlide 會依簡報結構寫文案、排版和圖表，之後用口語就能改某一頁；它也會檢查結論有沒有被藏起來、條列是不是太多。免費每月 7.5 萬 AI 標記、最多 3 份簡報、每份最多 25 頁，每天可匯出 5 次可編輯的 PowerPoint 或 Google 簡報，但會有「Made with MintSlide」浮水印。Pro 每月 8.99 美元，可去浮水印、每月 30 萬標記，另可 5 美元加購 5 萬標記。",
+ ["簡報",F,P],"簡報 投影片 PowerPoint Google 簡報 圖表 浮水印 免費 寫作檢查"),
+("pendraic","Pendraic","https://www.pendraic.com","寫作・給長篇小說用的寫作工作室，有世界觀和角色追蹤，免費就能用完整編輯器・免費可用",
+ "Pendraic 專門寫長篇故事：免費版有完整編輯器和世界觀工具，可同時進行 3 本書，匯出 Word、Markdown 或純文字，每天可生成 1 張封面和 1 張世界地圖。Essentials 每月 14.99 美元（年繳等於繳 10 個月），可同時進行 10 本書，並用你自己的 Claude 或 ChatGPT 金鑰在編輯器裡續寫、改寫、檢查文風和前後矛盾。Premium 每月 24.99 美元，超過 20 美元預算。付費 AI 也可改儲值官方代管錢包，不必自己管金鑰。",
+ ["寫作",F,P],"寫作 小說 長篇 世界觀 角色 編輯器 Word Markdown API 金鑰 免費"),
+("proseengine","ProseEngine","https://proseengine.app","寫作・小說編輯器，能幫你改稿、打分數、檢查前後矛盾，可用免費模型・免費可用",
+ "ProseEngine 是小說寫作工具，可把草稿依 14 個面向打分數、改寫語氣，也可帶自己的 API 金鑰或預付點數。免費版永久可用完整編輯器，最多 3 本書，有計量的 AI 對話和評分，並送一次不用金鑰的 AI 場景；也可用 Google 免費的 Gemini。最便宜付費是 Writer，月繳 9 歐元（約 10 美元；年繳等於每月 8 歐元），不限本書數量，AI 編輯不限次數，每月含 10 美元點數。更高階 Author 月繳 19 歐元，Studio 月繳 29 歐元已超過預算。",
+ ["寫作",F,P],"寫作 小說 編輯 評分 前後矛盾 API 金鑰 Gemini 歐元 免費"),
+("voxleto","Voxleto","https://voxleto.com","配音・免註冊的瀏覽器配音，有普通話，也可用本機開源聲音，不做聲音複製・免費可用",
+ "Voxleto 的語音工作室提供英、普、日、西、法、德語各 12 男 12 女的 AI 聲音，可預覽後下載 MP3、WAV 和字幕，不必註冊、沒有付費方案。伺服器聲音每天有字元上限（實際數字官網沒寫死），每次最多 160 字元（普通話和日文 60 字元）。同站的 Voice Loom 可在瀏覽器本機跑開源 Kokoro、Piper 聲音，支援 38 種語言、不限次數，每次最多 5,000 字元（普通話 2,000）。官方寫明不提供聲音複製和配對口型。中文品質未實測。",
+ ["配音",F],"配音 文字轉語音 TTS 普通話 中文 開源 Kokoro Piper 瀏覽器 免費 字幕"),
+("freetts","FreeTTS.ai","https://freetts.ai","配音・免註冊的線上配音，322 種聲音含中文，可下載 MP3・免費可用",
+ "在瀏覽器貼上最多 2,000 字元，選聲音和 8 種語氣風格後產生 MP3，不必註冊。訪客每天 10 次，免費註冊後每天 50 次；官方說核心功能完全免費，定價頁目前打不開，沒找到付費方案。共 322 種聲音、75 種語言，含 14 種中文聲音。官方說多數個人和商業用途可用，但授權細節要自己看條款。不做聲音複製。中文品質未實測。",
+ ["配音",F],"配音 文字轉語音 TTS 中文 免費 MP3 瀏覽器 多語"),
+("unidesk","Unidesk","https://unidesk.app","會議・不派機器人、在 Mac 和 Windows 本機錄音並整理會議紀錄・免費可用",
+ "Unidesk 在電腦本機錄 Zoom、Meet、Teams 等通話，不讓機器人進會，會後寫出逐字稿、摘要、決議和待辦；也可用快捷鍵把語音打進任何軟體。免費版會議和摘要都不限次數，資料放在你的電腦，支援 Apple 晶片 Mac 和 Windows 10／11；本機 AI 建議 24 GB 記憶體（16 GB 也能跑，會比較慢）。付費 Pro 美國每月 15 美元（年繳 150 美元），其他地區官網標每月 799 印度盧比，可改用雲端加速，每月 126 小時。Max 每月 25 美元，超過預算。",
+ ["會議",F,P],"會議紀錄 逐字稿 無機器人 本機 Zoom Meet Teams Windows Mac 摘要 待辦 語音輸入 免費"),
+("vowen","Vowen","https://vowen.ai","會議・Mac 和 Windows 本機語音輸入，也能不派機器人就做會議紀錄・免費可用",
+ "按住快捷鍵就能把話說進任何軟體，語音模型在本機跑；也可錄會議兩端聲音、標出說話者，不會讓機器人進會。聽寫永久免費、不限字數，可用本機模型或自己的雲端金鑰；免費版另含 10 場會議紀錄（最長 5 小時）、每天 10 次檔案轉寫和 5 次指令。Pro 一次買斷 49 美元（不是月費），會議、轉檔和指令都不限，一組授權最多 3 台裝置，支援 macOS 14 以上和 Windows 10 以上。官網首頁有黑五 15% 折扣到 11/30，這裡以原價 49 美元為準。",
+ ["會議",F],"會議紀錄 語音輸入 聽寫 無機器人 本機 Windows Mac 一次買斷 免費"),
+("browseruse","Browser Use","https://browser-use.com","自動化・開源的瀏覽器操作代理，可自架或按用量租雲端瀏覽器・免費可用",
+ "讓 AI 代理實際打開網頁、點選和填表。程式本身開源免費，可自架；官方雲端沒有月費，瀏覽器每小時 0.06 美元，中位每次任務約 0.006 美元，流量另計，新帳號送 1 美元額度，點數不會過期。適合自己寫代理或接現有助手，不是一鍵式的一般自動化軟體。",
+ ["自動化",F],"自動化 瀏覽器代理 開源 自架 網頁操作 點選 填表 AI agent 按用量計費 免費"),
+("composio","Composio","https://composio.dev","自動化・讓 Claude、Codex 或其他代理安全接上 2,000 多個 App・免費可用",
+ "Composio 幫 AI 代理處理 Gmail、Slack、Notion、GitHub 等 App 的登入和工具呼叫，也提供 MCP 端點。免費 Hobby 不必綁卡，每月 10 萬次工具呼叫（其中最多 2 萬次走官方代管 App）、5 萬次觸發事件、3 位成員，並送 2 美元即用工具點數。付費 Pro 每月 29 美元，已超過 20 美元預算。",
+ ["自動化",F],"自動化 AI 代理 MCP Claude Codex Gmail Slack Notion GitHub 工具呼叫 免費")
 ]
-assert len(T)==350
+assert len(T)==360
 def img(k):
     return "data:image/jpeg;base64,"+base64.b64encode(open(f"/workspace/ai-tools/img/{k}.jpg","rb").read()).decode()
 e=html.escape
@@ -1089,9 +1119,9 @@ btn.addEventListener('click',function(){var d=new Date(Date.now()+8*36e5).toISOS
  window.open(window.__niURL,'_blank');
  if(confirm('送出後要清除這些勾選嗎？（已列入的才會清除）')){for(var j=0;j<lines.length;j++)delete st[ks[j]];document.querySelectorAll('.c').forEach(function(c){if(!st[c.getAttribute('href')]){c.classList.remove('ni-on');c.querySelector('.nic').checked=false}});save();}});
 save();})();'''
-H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-17</title><style>
+H=f'''<!DOCTYPE html><html lang="zh-Hant-TW"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 工具精選 {len(T)} 個 2026-11-27</title><style>
 {CSS}</style></head>
-<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-17 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
+<body><h1>AI 工具精選 {len(T)} 個 <a href="tier/" style="font-size:15px;color:#111;background:#f5a623;border-radius:999px;padding:4px 12px;text-decoration:none;vertical-align:middle">🔥 從夯到拉排行榜</a></h1><div class="s">2026-11-27 更新・價格為當天官方定價頁所見・點卡片前往官網・以專門工具為主</div><div class="f" id="f"><div class="sb"><input id="q" type="search" placeholder="搜尋工具名稱、用途、關鍵字（例：字幕、SVG、台語）" autocomplete="off"><button id="qc" type="button">清除</button></div>{cb}<div class="pr">{pb}<span class="cnt" id="cnt">{len(T)} 個</span></div></div><div id="em">找不到符合的工具，換個關鍵字試試</div><div class="g">{"".join(cards)}</div><button id="nib" type="button"></button><script>
 {JS}
 </script></body></html>'''
 open("/workspace/ai-tools/index.html","w",encoding="utf-8").write(H)
